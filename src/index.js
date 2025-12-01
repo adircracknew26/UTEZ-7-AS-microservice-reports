@@ -11,7 +11,7 @@ mongoose.connect(process.env.MONGO_URI)
     .then(() => console.log('Servicio Reportes conectado a MongoDB'))
     .catch(err => console.error(err));
 
-app.use('/api/reports', require('./routes/reportRoutes'));
+app.use('/reports', require('./routes/reportRoutes'));
 
 const PORT = process.env.PORT || 4004;
 app.listen(PORT, () => console.log(`Microservicio Reportes corriendo en puerto ${PORT}`));
